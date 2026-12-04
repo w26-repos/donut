@@ -22,7 +22,7 @@ private val PLACE_FIELDS = listOf(Place.Field.DISPLAY_NAME, Place.Field.FORMATTE
  * @return the location, or null if it could not be read (location turned off, no fix)
  */
 // Only called after the user granted the location permission
-@SuppressLint("MissingPermission")
+// @SuppressLint("MissingPermission")
 suspend fun fetchCurrentLocation(context: Context): MatchLocation? {
     val location = LocationServices.getFusedLocationProviderClient(context)
         .getCurrentLocation(Priority.PRIORITY_HIGH_ACCURACY, null)
